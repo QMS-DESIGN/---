@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЮБАБА - Доставка Еды</title>
+    <link rel="icon" href="/images/Group 158.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+</head>
+<body>
+    <header>
+        <img src="/images/Логотип Юбаба на прозрачном фоне1 2.png" alt="logo" class="logo">
+        <div class="search">
+            <input type="text" class="search-input" placeholder="Введите адрес для доставки">
+            <button class="search-btn">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M7.99636 2.91667C5.19097 2.91667 2.91675 5.19089 2.91675 7.99629C2.91675 10.8017 5.19097 13.0759 7.99636 13.0759C9.40014 13.0759 10.6689 12.5081 11.5897 11.5867C12.5094 10.6662 13.076 9.39859 13.076 7.99629C13.076 5.19089 10.8018 2.91667 7.99636 2.91667ZM0.416748 7.99629C0.416748 3.81018 3.81026 0.416668 7.99636 0.416668C12.1825 0.416668 15.576 3.81018 15.576 7.99629C15.576 9.63662 15.0539 11.1565 14.1683 12.3968L18.3876 16.6161C18.8757 17.1043 18.8757 17.8957 18.3876 18.3839C17.8994 18.872 17.108 18.872 16.6198 18.3839L12.4011 14.1652C11.16 15.0526 9.63857 15.5759 7.99636 15.5759C3.81026 15.5759 0.416748 12.1824 0.416748 7.99629Z" fill="white"/>
+</svg>
+            </button>
+        </div>
+        <nav>
+            <a href="#">Главная</a>
+            <button class="cart">Корзина</button>
+            <p class="status">Закрыто</p>
+        </nav>
+    </header>
+    <main>
+        <div class="backdrop"></div>
+        <div class="cart-menu">
+            <div class="cart-menu-main">
+                <div class="cart-head">
+                    <img src="/images/Shopping_Cart.svg" alt="КОРЗИНА">
+                    <h2>КОРЗИНА</h2>
+                    <button class="update">
+                        <img src="/images/update.svg" alt="update-ico">
+                    </button>
+                    <button class="close">
+                        <img src="/images/close.svg" alt="close-ico">
+                    </button>
+                </div>
+                <div class="elements">
+                    
+                </div>
+                <div class="cost">
+                    <div class="product-cost">
+                        <h5>Стоимость товаров:</h5>
+                        <p>NUM ₽</p>
+                    </div>
+                    <div class="delivery-cost">
+                        <h5>Стоимость доставки:</h5>
+                        <p>NUM ₽</p>
+                    </div>
+                </div>
+                <div class="buy">
+                    <div class="buy-text">
+                        <p>Итого к оплате:</p>
+                        <h5>NUM ₽</h5>
+                    </div>
+                    <button class="buy-btn">Далее</button>
+                </div>
+            </div>            
+        </div>
+        
+        <img src="/images/Background.png" alt="background" class="background">
+        <div class="hero">
+            <div class="text-hero">
+                <p class="action">АКЦИЯ!</p>
+                <h1>ВКУСНЕЙШИЕ РОЛЛЫ, ПО НИЗКИМ ЦЕНАМ</h1>
+                <p class="desk">Закажи наши фирменные роллы по промокоду WEBSITE и получи 30% скидку </p>
+            </div>
+            <div class="nav-slider">
+                <a href="#All" class="link">ВСЕ ТОВАРЫ</a>
+                <a href="#salads" class="link">САЛАТЫ</a>
+                <a href="#rice" class="link">ЛАПША/РИС</a>
+                <a href="#snacks" class="link">ЗАКУСКИ</a>
+                <a href="#poke" class="link">ПОКЕ</a>
+                <a href="#cold" class="link">РОЛЛЫ</a>
+                <a href="#drinks" class="link">НАПИТКИ</a>
+                <a href="#deserts" class="link">ДЕСЕРТЫ</a>
+                <a href="#soup" class="link">СУПЫ</a>
+            </div>
+            <div class="sauce">
+                <div class="info-sauce">
+                    <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M25.0001 41.6666C34.2048 41.6666 41.6668 34.2047 41.6668 25C41.6668 15.7952 34.2048 8.33329 25.0001 8.33329C15.7953 8.33329 8.33342 15.7952 8.33342 25C8.33342 34.2047 15.7953 41.6666 25.0001 41.6666ZM25.0001 45.8333C36.506 45.8333 45.8334 36.5059 45.8334 25C45.8334 13.494 36.506 4.16663 25.0001 4.16663C13.4941 4.16663 4.16675 13.494 4.16675 25C4.16675 36.5059 13.4941 45.8333 25.0001 45.8333Z" fill="white"/>
+                        <path d="M22.9167 25C22.9167 23.8494 23.8495 22.9166 25.0001 22.9166C26.1507 22.9166 27.0834 23.8494 27.0834 25V33.3333C27.0834 34.4839 26.1507 35.4166 25.0001 35.4166C23.8495 35.4166 22.9167 34.4839 22.9167 33.3333V25Z" fill="white"/>
+                        <path d="M27.0834 16.6666C27.0834 17.8172 26.1507 18.75 25.0001 18.75C23.8495 18.75 22.9167 17.8172 22.9167 16.6666C22.9167 15.516 23.8495 14.5833 25.0001 14.5833C26.1507 14.5833 27.0834 15.516 27.0834 16.6666Z" fill="white"/>
+                    </svg>
+                </div>
+                <div class="text-sauce">
+                    <h3>НЕ ЗАБУДЬТЕ ПРО СОУСЫ</h3>
+                    <p>Васаби, совевый соус и имбирь оплачиваются отдельно</p>
+                </div>
+            </div>
+        </div>
+        <h2 class="products-h2" id="All">АССОРТИМЕНТ ТОВАРОВ</h2>
+        <div class="cards">
+            <h3>САЛАТЫ:</h3>
+            <div class="card" id="salads">
+                <img src="/images/salad-ubaba.png" alt="salad-ubaba">
+                <div>
+                    <h4>САЛАТ ЮБАБА</h4>
+                    <p>200 ГР.</p>
+                </div>
+                <p>Состав: авокадо, лосось, краб, масаго, лук зеленый, соус</p>
+                <button>630 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 5.png" alt="Drevesniye Gribi">
+                <div>
+                    <h4>ДРЕВЕСНЫЕ ГРИБЫ</h4>
+                    <p>200 ГР.</p>
+                </div>
+                <p>Состав: древесные грибы, битые огурцы, маринад, кинза, арахис-чили, кунжут</p>
+                <button>350 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 6.png" alt="Chuka salad">
+                <div>
+                    <h4>САЛАТ ЧУКА</h4>
+                    <p>150 ГР.</p>
+                </div>
+                <p>Состав: чука, лимон, кунжут, ореховый соус</p>
+                <button>360 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 3.png" alt="ЦЕЗАРЬ С КРЕВЕТКОЙ">
+                <div>
+                    <h4>ЦЕЗАРЬ С КРЕВЕТКОЙ</h4>
+                    <p>200 ГР.</p>
+                </div>
+                <p>Состав: салат айсберг, шпинат, креветки, помидор черри, пармезан, соус цезарь, сухари</p>
+                <button>480 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 4.png" alt="ЦЕЗАРЬ С КУРИЦЕЙ">
+                <div>
+                    <h4>ЦЕЗАРЬ С КУРИЦЕЙ</h4>
+                    <p>210 ГР.</p>
+                </div>
+                <p>Состав: салат айсберг, шпинат, курица, помидор черри, пармезан, соус цезарь, сухари</p>
+                <button>420 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="rice">ЛАПША / РИС</h3>
+            <div class="card">
+                <img src="/images/image 1.png" alt="ЛАПША С УТКОЙ">
+                <div>
+                    <h4>ЛАПША С УТКОЙ</h4>
+                    <p>350 ГР.</p>
+                </div>
+                <p>Состав: пшеничная лапша, соус, утка, кабачок, морковь, зелёный лук, кунжут</p>
+                <button>550 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 2.png" alt="ЛАПША КАРРИ">
+                <div>
+                    <h4>ЛАПША КАРРИ</h4>
+                    <p>400 ГР.</p>
+                </div>
+                <p>Состав: пшеничная лапша, соус карри, курица, пармезан, кабачок, морковь, лук репчатый, сливки</p>
+                <button>490 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 7.png" alt="УДОН КУРИЦА">
+                <div>
+                    <h4>УДОН КУРИЦА</h4>
+                    <p>450 ГР.</p>
+                </div>
+                <p>Состав: лапша, курица, соус, фасоль, перец болгарский, морковь, лук репчатый, кукуруза, арахис-чили, лук зелёный</p>
+                <button>490 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 8.png" alt="УДОН МОРИКИ">
+                <div>
+                    <h4>УДОН МОРИКИ</h4>
+                    <p>460 ГР.</p>
+                </div>
+                <p>Состав: лапша, мидии, кальмар, креветки, соус, фасоль, перец болгарский, морковь, лук репчатый, кукуруза, арахис чили, лук зелёный</p>
+                <button>590 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 9.png" alt="РИС КУРИЦА">
+                <div>
+                    <h4>РИС КУРИЦА</h4>
+                    <p>450 ГР.</p>
+                </div>
+                <p>Состав: рис, курица, соус, фасоль, перец болгарский, морковь, лук репчатый, кукуруза, арахис-чили, лук зелёный</p>
+                <button>450 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 10.png" alt="РИС МОРИКИ">
+                <div>
+                    <h4>РИС МОРИКИ</h4>
+                    <p>460 ГР.</p>
+                </div>
+                <p>Состав: рис, мидии, кальмар, соус, фасоль, перец болгарский, мокровь, лук репчатый, кукуруза, арахис-чили, лук зелёный</p>
+                <button>550 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="Snacks">ЗАКУСКИ</h3>
+            <div class="card">
+                <img src="/images/image 11.png" alt="МИДИИ СПАЙСИ">
+                <div>
+                    <h4>МИДИИ СПАЙСИ</h4>
+                    <p>4 ШТ.</p>
+                </div>
+                <p>Состав: мидии, спайси соус, кунжут, унаги, лимон</p>
+                <button>650 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 12.png" alt="МИДИИ СЫРНЫЕ">
+                <div>
+                    <h4>МИДИИ СЫРНЫЕ</h4>
+                    <p>4 ШТ.</p>
+                </div>
+                <p>Состав: мидии, сырный соус, пармезан, кунжут, унаги, лимон</p>
+                <button>650 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 13.png" alt="КРЕВЕТКИ ВАСАБИ">
+                <div>
+                    <h4>КРЕВЕТКИ ВАСАБИ</h4>
+                    <p>4 ШТ.</p>
+                </div>
+                <p>Состав: креветки в кляре, соус васаби, масаго, креветочные чипсы</p>
+                <button>550 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 14.png" alt="СЫРНЫЕ ПАЛОЧКИ">
+                <div>
+                    <h4>СЫРНЫЕ ПАЛОЧКИ</h4>
+                    <p>5 ШТ.</p>
+                </div>
+                <p></p>
+                <button>300 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 15.png" alt="КАРТОФЕЛЬНЫЕ ДОЛЬКИ">
+                <div>
+                    <h4>КАРТОФЕЛЬНЫЕ ДОЛЬКИ</h4>
+                    <p>180 ГР.</p>
+                </div>
+                <p>Состав: картофельные дольки, соль, паприка, чеснок</p>
+                <button>250 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 16.png" alt="КАРТОФЕЛЬ ФРИ">
+                <div>
+                    <h4>КАРТОФЕЛЬ ФРИ</h4>
+                    <p>180 ГР.</p>
+                </div>
+                <p>Состав: картофель фри, соль, паприка, чеснок</p>
+                <button>250 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="poke">ПОКЕ</h3>
+            <div class="card">
+                <img src="/images/image 17.png" alt="ПОКЕ КРЕВЕТКА">
+                <div>
+                    <h4>ПОКЕ КРЕВЕТКА</h4>
+                    <p>330 ГР.</p>
+                </div>
+                <p>Состав: рис, креветки, чука, черри, древесные грибы, кукуруза, ореховый соус</p>
+                <button>540 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 18.png" alt="ПОКЕ ЛОСОСЬ">
+                <div>
+                    <h4>ПОКЕ ЛОСОСЬ</h4>
+                    <p>330 ГР.</p>
+                </div>
+                <p>Состав: рис, лосось, шпинат, черри, чука, авокадо,  манго, ананасовый соус</p>
+                <button>600 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="cold">РОЛЛЫ ХОЛОДНЫЕ</h3>
+            <div class="card">
+                <img src="/images/image 19.png" alt="ФИЛАДЕЛЬФИЯ">
+                <div>
+                    <h4>ФИЛАДЕЛЬФИЯ</h4>
+                    <p>260 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, сыр творожный, огурец, лосось</p>
+                <button>700 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 20.png" alt="СИГМА">
+                <div>
+                    <h4>СИГМА</h4>
+                    <p>330 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, креветка в кляре, огурец, лосось, авокадо, унаги, соус айоли</p>
+                <button>850 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 21.png" alt="ФИЛАДЕЛЬФИЯ С МАНГО">
+                <div>
+                    <h4>ФИЛАДЕЛЬФИЯ С МАНГО</h4>
+                    <p>260 ГР.</p>
+                </div>
+                <p>Состав: креветки в кляре, соус васаби, масаго, креветочные чипсы</p>
+                <button>700 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 22.png" alt="ЭБИ МАНГО">
+                <div>
+                    <h4>ЭБИ МАНГО</h4>
+                    <p>265 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, креветки темпура, манго, соус унаги</p>
+                <button>560 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 23.png" alt="КАЛИФОРНИЯ С ЛОСОСЕМ">
+                <div>
+                    <h4>КАЛИФОРНИЯ С ЛОСОСЕМ</h4>
+                    <p>250 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, огурец, авокадо, лосось, масаго</p>
+                <button>520 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 24.png" alt="КАЛИФОРНИЯ С КРАБОМ">
+                <div>
+                    <h4>КАЛИФОРНИЯ С КРАБОМ</h4>
+                    <p>250 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, огурец, авокадо, краб, масаго</p>
+                <button>490 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 25.png" alt="КАЛИФОРНИЯ С УГРЕМ">
+                <div>
+                    <h4>КАЛИФОРНИЯ С УГРЕМ</h4>
+                    <p>250 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, огурец, авокадо, угорь, масаго</p>
+                <button>520 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 26.png" alt="КАЛИФОРНИЯ С КРЕВЕТКОЙ">
+                <div>
+                    <h4>КАЛИФОРНИЯ С КРЕВЕТКОЙ</h4>
+                    <p>250 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, огурец, авокадо, креветка, масаго</p>
+                <button>490 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 27.png" alt="МАКИ ЛОСОСЬ">
+                <div>
+                    <h4>МАКИ ЛОСОСЬ</h4>
+                    <p>150 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, лосось</p>
+                <button>350 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 28.png" alt="МАКИ УГОРЬ">
+                <div>
+                    <h4>МАКИ УГОРЬ</h4>
+                    <p>150 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, угорь, унаги, кунжут</p>
+                <button>340 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 29.png" alt="МАКИ КРЕВЕТКА">
+                <div>
+                    <h4>МАКИ КРЕВЕТКА</h4>
+                    <p>150 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, креветка</p>
+                <button>330 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 30.png" alt="РОЛЛ ОГУРЕЦ">
+                <div>
+                    <h4>РОЛЛ ОГУРЕЦ</h4>
+                    <p>140 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, огурец, кунжут</p>
+                <button>200 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 31.png" alt="ОВОЩНОЙ">
+                <div>
+                    <h4>ОВОЩНОЙ</h4>
+                    <p>230 ГР.</p>
+                </div>
+                <p>Состав: рис, норм, огурец, перец болгарский, редька такуан, помидор, салат айсберг, соус</p>
+                <button>390 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 32.png" alt="КИДО">
+                <div>
+                    <h4>КИДО</h4>
+                    <p>170 ГР.</p>
+                </div>
+                <p>Состав: рисовая бумага, творожный сыр, масаго, шпинат, лосось, креветка, авокадо</p>
+                <button>550 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 33.png" alt="МИЮКИ">
+                <div>
+                    <h4>МИЮКИ</h4>
+                    <p>280 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, креветка в кляре, огурец, замес крабовый, угорь, унаги, кунжут кимчи</p>
+                <button>680 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 34.png" alt="КАНАДА">
+                <div>
+                    <h4>КАНАДА</h4>
+                    <p>275 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, лосось, авокадо, угорь, унаги, кунжут</p>
+                <button>600 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 35.png" alt="БОНИТО">
+                <div>
+                    <h4>БОНИТО</h4>
+                    <p>230 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, семга слабосолёная, авокадо, струшка тунца</p>
+                <button>470 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="grilled">РОЛЛЫ ЖАРЕНЫЕ</h3>
+            <div class="card">
+                <img src="/images/image 36.png" alt="ТЕМПУРА С УГРЕМ">
+                <div>
+                    <h4>ТЕМПУРА С УГРЕМ</h4>
+                    <p>280 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, лосось, угорь, унаги, кляр, сухари, кунжут кимчи</p>
+                <button>700 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 37.png" alt="ТЕМПУРА С КРЕВЕТКОЙ">
+                <div>
+                    <h4>ТЕМПУРА С КРЕВЕТКОЙ</h4>
+                    <p>200 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, ореховый соус, кунжут, имбирь, огурец, креветки, кляр, сухари</p>
+                <button>460 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 38.png" alt="ЦЕЗАРЬ">
+                <div>
+                    <h4>ЦЕЗАРЬ</h4>
+                    <p>240 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, курица, соус цезарь, пармезан, помидор, айсберг, кляр, сухари</p>
+                <button>450 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 39.png" alt="ТЕМПУРА С ЛОСОСЕМ">
+                <div>
+                    <h4>ТЕМПУРА С ЛОСОСЕМ</h4>
+                    <p>200 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, сыр творожный, лосось, огурец, соус спайси, унаги, кляр, сухари, кунжут кимчи.</p>
+                <button>520 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 40.png" alt="МУРАКАМИ">
+                <div>
+                    <h4>МУРАКАМИ</h4>
+                    <p>260 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, сыр творожный, лосось, угорь, огурец, кляр, сухари</p>
+                <button>550 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="baked">РОЛЛЫ ЗАПЕЧЕНЫЕ</h3>
+            <div class="card">
+                <img src="/images/image 41.png" alt="ЗАПЕЧЕННЫЙ С КРЕВЕТКОЙ И КРАБОМ">
+                <div>
+                    <h4>ЗАПЕЧЕННЫЙ С КРЕВЕТКОЙ И КРАБОМ</h4>
+                    <p>350 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, сыр творожный, огурец, креветка, масаго, замес крабовый, унаги.</p>
+                <button>550 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 42.png" alt="ЗАПЕЧЕННЫЙ С КУРИЦЕЙ">
+                <div>
+                    <h4>ЗАПЕЧЕННЫЙ С КУРИЦЕЙ</h4>
+                    <p>340 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, сыр творожный, огурец, курица, кунжут, замес сырный, унаги</p>
+                <button>450 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 43.png" alt="ЗАПЕЧЕННЫЙ С УГРЕМ">
+                <div>
+                    <h4>ЗАПЕЧЕННЫЙ С УГРЕМ</h4>
+                    <p>330 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, огурец, лук зеленый, угорь, замес сырный, унаги</p>
+                <button>620 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 44.png" alt="ЗАПЕЧЕННЫЙ С КРАБОМ">
+                <div>
+                    <h4>ЗАПЕЧЕННЫЙ С КРАБОМ</h4>
+                    <p>460 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, огурец, замес крабовый, унаги.</p>
+                <button>590 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 45.png" alt="ЗАПЕЧЕННЫЙ С ЛОСОСЕМ">
+                <div>
+                    <h4>ЗАПЕЧЕННЫЙ С ЛОСОСЕМ</h4>
+                    <p>450 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, творожный сыр, огурец, замес лосося, унаги</p>
+                <button>600 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 46.png" alt="ДОМБАЙ">
+                <div>
+                    <h4>ДОМБАЙ</h4>
+                    <p>700 ГР.</p>
+                </div>
+                <p>Состав: рис, нори, сыр творожный, угорь, яблоко, лосось, соус айоли, унаги</p>
+                <button>700 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="drinks">НАПИТКИ</h3>
+            <div class="card">
+                <img src="/images/image 47.png" alt="VINUT СОК">
+                <div>
+                    <h4>VINUT СОК</h4>
+                    <p>350 ГР.</p>
+                </div>
+                <p>Уточнайте наличие вкусов</p>
+                <button>190 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="deserts">ДЕСЕРТЫ</h3>
+            <div class="card">
+                <img src="/images/image 48.png" alt="МОТИ МАНГО-МАРАКУЙЯ">
+                <div>
+                    <h4>МОТИ МАНГО-МАРАКУЙЯ</h4>
+                    <p></p>
+                </div>
+                <p></p>
+                <button>180 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 49.png" alt="МОТИ МАЛИНА">
+                <div>
+                    <h4>МОТИ МАЛИНА</h4>
+                    <p></p>
+                </div>
+                <p></p>
+                <button>180 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 50.png" alt="МОТИ СМОРОДИНА">
+                <div>
+                    <h4></h4>
+                    <p></p>
+                </div>
+                <p></p>
+                <button>180 ₽</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h3 id="soups">СУПЫ</h3>
+            <div class="card">
+                <img src="/images/image 51.png" alt="КИМЧИ С УТКОЙ">
+                <div>
+                    <h4>КИМЧИ С УТКОЙ</h4>
+                    <p>600 ГР.</p>
+                </div>
+                <p>Состав: бульон утиный, тофу, капуста кимчи, водоросли вакаме, утка, кунжут, лапша</p>
+                <button>580 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 52.png" alt="ТОМ ЯМ МОРИКИ">
+                <div>
+                    <h4>ТОМ ЯМ МОРИКИ</h4>
+                    <p>580 ГР.</p>
+                </div>
+                <p>Состав: бульон, кокосовое молоко, вешки, черри, мидии, креветки, кальмар, кинза, чилли, лайм, лук, рис, кунжут</p>
+                <button>600 ₽</button>
+            </div>
+            <div class="card">
+                <img src="/images/image 53.png" alt="ТОМ ЯМ С КУРИЦЕЙ">
+                <div>
+                    <h4>ТОМ ЯМ С КУРИЦЕЙ</h4>
+                    <p>580 ГР.</p>
+                </div>
+                <p>Состав: бульон, кокосовое молоко, вешки, черри, лайм, курица, лук, рис, кинза, чилли, кунжут</p>
+                <button>550 ₽</button>
+            </div>
+        </div>
+        <div class="delivery">
+            <h2>ДОСТАВКА РОЛЛОВ В РОСТОВЕ-НА-ДОНУ</h2>
+            <p>Мы работаем по всему Ростову, а еще возим в ближайшие пригороды. В некоторые районы города мы успеваем доставить за 30 минут. А среднее время ожидания доставки — 50-80 минут и зависит от загруженности кухни, ситуации в городе и вашего адреса.
+Наши роллы готовятся из самых свежих ингредиентов, с соблюдением всех традиций японской кухни. Мы гарантируем качество каждого заказа и оперативную доставку роллов и суши по Ростову-на-Дону и пригородам.</p>
+            <p id="red">Заказать роллы в Ростове-на-Дону с доставкой на дом — просто, быстро и удобно!</p>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-info">
+            <div class="footer-text">
+                <div class="service">
+                    <div class="underline-h2">
+                        <h2>СЕРВИС</h2>
+                        <img src="/images/Cloud.svg" alt="СЕРВИС">
+                    </div>
+                    <ul>
+                        <li>Главная</li>
+                        <li>Доставка</li>
+                        <li>Оплата</li>
+                        <li>Отзывы</li>
+                    </ul>
+                </div>
+                <div class="policy">
+                    <div class="underline-h2">
+                        <h2>ПРАВОВАЯ ИНФОРМАЦИЯ</h2>
+                        <img src="/images/Group 126.svg" alt="СЕРВИС">
+                    </div>
+                    <ul>
+                        <li>Политика конфиденциальности</li>
+                        <li>Oферта</li>
+                        <li>Безопасные платежи</li>
+                        <li>Политики возврата</li>
+                    </ul>
+                </div>
+                <div class="work-time">
+                    <h2>+7 938 138-99-09</h2>
+                    <p>Время работы: с 11:00 до 22:00</p>
+                </div>
+            </div>
+            <div class="socials">
+                <h2>НАШИ СОЦ. СЕТИ</h2>
+                <p>Будьте в курсе всех новостей</p>
+                <div class="buttons">
+                    <button><img src="/images/WhatsApp.svg" alt="WhatsApp"></button>
+                    <button><img src="/images/VK.png" alt="VK"></button>
+                    <button><img src="/images/Vector.svg" alt="Telegram"></button>
+                </div>
+            </div>
+        </div>
+        <div class="under-footer">
+            <h3>ЮБАБА 2025.</h3>
+            <p>Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
